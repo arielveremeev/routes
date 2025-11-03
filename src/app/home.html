@@ -1,0 +1,16 @@
+<section class="hero container">
+  <h2>Today's specials</h2>
+  <p class="lead">Click an image to view details.</p>
+
+  <div class="grid">
+    <article *ngFor="let item of items" class="card">
+      <a [routerLink]="['/item', item.id]" class="img-link">
+        <img [src]="item.img" [alt]="item.name"/>
+      </a>
+      <div class="meta">
+        <div class="title">{{ item.name }}</div>
+        <div class="price">{{ item.price }}</div>
+      </div>
+    </article>
+  </div>
+</section>

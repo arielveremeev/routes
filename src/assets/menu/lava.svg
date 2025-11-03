@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#fff8f0"/>
+  <g transform="translate(300,140)">
+    <rect x="100" y="80" width="400" height="320" rx="24" fill="#3b1b17"/>
+    <rect x="160" y="140" width="280" height="200" rx="16" fill="#2b0d0a"/>
+    <ellipse cx="300" cy="240" rx="80" ry="60" fill="#8b3a3a"/>
+    <ellipse cx="300" cy="240" rx="50" ry="35" fill="#c95050"/>
+    <circle cx="280" cy="230" r="12" fill="#ff6b6b" opacity="0.8"/>
+    <circle cx="320" cy="245" r="10" fill="#ff6b6b" opacity="0.8"/>
+    <path d="M 240,360 Q 250,340 260,360 Q 270,340 280,360 Q 290,340 300,360 Q 310,340 320,360 Q 330,340 340,360 Q 350,340 360,360" fill="#f4d4a8" stroke="#d4a574" stroke-width="3"/>
+  </g>
+  <text x="600" y="640" font-family="Inter, Arial" font-size="48" text-anchor="middle" fill="#3b1b16">Chocolate Lava Cake</text>
+</svg>

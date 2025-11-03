@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#f0f8f8"/>
+  <g id="plate">
+    <ellipse cx="600" cy="450" rx="320" ry="280" fill="#ffffff" stroke="#d1d5db" stroke-width="6"/>
+  </g>
+  <g id="salmon">
+    <path d="M 400 400 Q 600 350 800 400 L 780 480 Q 600 510 420 480 Z" fill="#fa8072" stroke="#e56d5f" stroke-width="4"/>
+    <line x1="450" y1="400" x2="440" y2="470" stroke="#d8564a" stroke-width="2" opacity="0.5"/>
+    <line x1="550" y1="380" x2="540" y2="485" stroke="#d8564a" stroke-width="2" opacity="0.5"/>
+    <line x1="650" y1="380" x2="640" y2="485" stroke="#d8564a" stroke-width="2" opacity="0.5"/>
+    <line x1="750" y1="400" x2="740" y2="470" stroke="#d8564a" stroke-width="2" opacity="0.5"/>
+  </g>
+  <g id="lemon">
+    <circle cx="720" cy="420" r="35" fill="#fff44f" stroke="#e8d639" stroke-width="3"/>
+    <path d="M 720 385 L 720 455 M 685 420 L 755 420" stroke="#e8d639" stroke-width="2"/>
+  </g>
+  <g id="herbs">
+    <rect x="480" y="440" width="3" height="30" fill="#2d5016" transform="rotate(15 481 455)"/>
+    <ellipse cx="481" cy="445" rx="8" ry="4" fill="#4a7c2c" transform="rotate(15 481 445)"/>
+    <rect x="540" y="450" width="3" height="25" fill="#2d5016" transform="rotate(-10 541 462)"/>
+    <ellipse cx="541" cy="453" rx="7" ry="4" fill="#4a7c2c" transform="rotate(-10 541 453)"/>
+  </g>
+  <text x="600" y="650" font-family="Arial" font-size="42" text-anchor="middle" fill="#d97555">Grilled Salmon</text>
+</svg>

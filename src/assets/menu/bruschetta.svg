@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#fef6e4"/>
+  <g id="toast">
+    <rect x="300" y="300" width="600" height="200" rx="20" fill="#d4a574" stroke="#b8935f" stroke-width="8"/>
+    <rect x="310" y="310" width="580" height="180" rx="15" fill="#f5deb3"/>
+  </g>
+  <g id="tomatoes">
+    <circle cx="450" cy="350" r="30" fill="#ff6347"/>
+    <circle cx="550" cy="370" r="28" fill="#ff6347"/>
+    <circle cx="650" cy="350" r="32" fill="#ff6347"/>
+    <circle cx="750" cy="380" r="29" fill="#ff6347"/>
+    <circle cx="500" cy="420" r="27" fill="#ff6347"/>
+    <circle cx="700" cy="430" r="30" fill="#ff6347"/>
+  </g>
+  <g id="basil" opacity="0.9">
+    <ellipse cx="480" cy="390" rx="15" ry="25" fill="#2d5016" transform="rotate(20 480 390)"/>
+    <ellipse cx="620" cy="360" rx="12" ry="22" fill="#2d5016" transform="rotate(-15 620 360)"/>
+    <ellipse cx="720" cy="410" rx="14" ry="24" fill="#2d5016" transform="rotate(30 720 410)"/>
+  </g>
+  <text x="600" y="600" font-family="Arial" font-size="42" text-anchor="middle" fill="#8b4513">Bruschetta</text>
+</svg>

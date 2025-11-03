@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#fef9f0"/>
+  <g transform="translate(300,180)">
+    <ellipse cx="300" cy="200" rx="280" ry="160" fill="#f4e4c1" stroke="#d4a574" stroke-width="8"/>
+    <path d="M 200,160 Q 250,120 300,140 Q 350,120 400,160" fill="none" stroke="#8b6f47" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 220,200 Q 260,180 300,200 Q 340,180 380,200" fill="none" stroke="#8b6f47" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 240,240 Q 270,220 300,240 Q 330,220 360,240" fill="none" stroke="#8b6f47" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="250" cy="190" r="8" fill="#3d2817"/>
+    <circle cx="320" cy="210" r="6" fill="#3d2817"/>
+    <circle cx="360" cy="180" r="7" fill="#3d2817"/>
+  </g>
+  <text x="600" y="640" font-family="Inter, Arial" font-size="48" text-anchor="middle" fill="#6b4423">Truffle Pasta</text>
+</svg>

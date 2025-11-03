@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#f8f4ed"/>
+  <g id="mushroom1">
+    <ellipse cx="400" cy="400" rx="80" ry="60" fill="#8b7355"/>
+    <ellipse cx="400" cy="390" rx="75" ry="55" fill="#a0826d"/>
+    <rect x="375" y="400" width="50" height="70" rx="10" fill="#d4c4b0"/>
+    <circle cx="420" cy="380" r="8" fill="#f5e6d3"/>
+    <circle cx="385" cy="395" r="6" fill="#f5e6d3"/>
+  </g>
+  <g id="mushroom2">
+    <ellipse cx="600" cy="380" rx="85" ry="65" fill="#8b7355"/>
+    <ellipse cx="600" cy="370" rx="80" ry="60" fill="#a0826d"/>
+    <rect x="573" y="380" width="54" height="80" rx="10" fill="#d4c4b0"/>
+    <circle cx="625" cy="360" r="9" fill="#f5e6d3"/>
+    <circle cx="580" cy="375" r="7" fill="#f5e6d3"/>
+  </g>
+  <g id="mushroom3">
+    <ellipse cx="800" cy="410" rx="75" ry="58" fill="#8b7355"/>
+    <ellipse cx="800" cy="400" rx="70" ry="53" fill="#a0826d"/>
+    <rect x="777" y="410" width="46" height="65" rx="10" fill="#d4c4b0"/>
+    <circle cx="818" cy="390" r="7" fill="#f5e6d3"/>
+    <circle cx="788" cy="405" r="6" fill="#f5e6d3"/>
+  </g>
+  <g id="filling" opacity="0.8">
+    <circle cx="400" cy="420" r="12" fill="#f4e5c2"/>
+    <circle cx="600" cy="400" r="14" fill="#f4e5c2"/>
+    <circle cx="800" cy="430" r="11" fill="#f4e5c2"/>
+  </g>
+  <text x="600" y="600" font-family="Arial" font-size="42" text-anchor="middle" fill="#6b5845">Stuffed Mushrooms</text>
+</svg>
